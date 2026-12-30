@@ -9,7 +9,7 @@
  * - Noto Serif JP (見出し) × Noto Sans JP (本文)
  * ====================================================
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import CTAButton from "@/components/CTAButton";
 import FormModal from "@/components/FormModal";
 import GoldDivider from "@/components/GoldDivider";
@@ -732,6 +732,13 @@ function PhotoSlider() {
     { src: COLLAGE.kouza, caption: "全国各地での講座の様子" },
     { src: COLLAGE.retreat, caption: "国内外リトリートの様子" },
   ];
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setCurrent(previous => (previous + 1) % photos.length);
+    }, 4000);
+    return () => window.clearInterval(timer);
+  }, [photos.length]);
 
   return (
     <div className="relative overflow-hidden rounded-xl shadow-lg">
