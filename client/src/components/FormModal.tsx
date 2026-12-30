@@ -32,7 +32,7 @@ export default function FormModal({ isOpen, onClose }: FormModalProps) {
     setIsSubmitting(true);
 
     try {
-      await fetch("/api/submit", {
+      const response = await fetch("/api/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -40,6 +40,10 @@ export default function FormModal({ isOpen, onClose }: FormModalProps) {
           phone: phone.trim(),
         }),
       });
+      const result = await response.json();
+      if (!response.ok || result.success !== true) {
+        throw new Error(result.error || "送信できませんでした。もう一度お試しください");
+      }
 
       if (typeof window !== "undefined" && (window as any).fbq) {
         (window as any).fbq("track", "Lead", {
@@ -48,8 +52,9 @@ export default function FormModal({ isOpen, onClose }: FormModalProps) {
       }
 
       window.location.href = LINE_URL;
-    } catch {
-      window.location.href = LINE_URL;
+    } catch (submissionError) {
+      setError(submissionError instanceof Error ? submissionError.message : "送信できませんでした。もう一度お試しください");
+      setIsSubmitting(false);
     }
   };
 

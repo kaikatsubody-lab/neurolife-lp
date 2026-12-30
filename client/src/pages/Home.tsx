@@ -20,27 +20,27 @@ import { ChevronDown, Star, CheckCircle, Clock, MessageCircle } from "lucide-rea
 
 // CDN URLs for manga images
 const MANGA = {
-  m1: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/1_93e01fa8.jpg",
-  m2: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/2_eb4eee1e.jpg",
-  m3: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/3_ab3a35b2.jpg",
-  m4: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/4_318c7bc8.jpg",
-  m5: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/5_a9756dd5.jpg",
-  m6: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/6_43ad0a41.jpg",
-  m7: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/7_95e27ef0.jpg",
-  m8: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/8_5cbb5337.jpg",
-  m9: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/9_0ff2fef1.jpg",
-  m10: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/10_d4e1e88d.jpg",
-  m11: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/11_d63a39f0.jpg",
+  m1: "/images/1_93e01fa8.jpg",
+  m2: "/images/2_eb4eee1e.jpg",
+  m3: "/images/3_ab3a35b2.jpg",
+  m4: "/images/4_318c7bc8.jpg",
+  m5: "/images/5_a9756dd5.jpg",
+  m6: "/images/6_43ad0a41.jpg",
+  m7: "/images/7_95e27ef0.jpg",
+  m8: "/images/8_5cbb5337.jpg",
+  m9: "/images/9_0ff2fef1.jpg",
+  m10: "/images/10_d4e1e88d.jpg",
+  m11: "/images/11_d63a39f0.jpg",
 };
 
 // Collage photos
 const COLLAGE = {
-  kouza: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/kouza-collage_5c83c006.jpg",
-  retreat: "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/retreat-collage_b992dd99.jpg",
+  kouza: "/images/kouza-collage_5c83c006.jpg",
+  retreat: "/images/retreat-collage_b992dd99.jpg",
 };
 
 // Brain-body concept image
-const BRAIN_BODY = "https://d2xsxph8kpxj0f.cloudfront.net/310519663158061435/BctSMXLWunnVtABy2Hc8Pp/brain-body-concept-KCVTzzdqnC6sX7XCqUBhKu.webp";
+const BRAIN_BODY = "/images/brain-body-concept-KCVTzzdqnC6sX7XCqUBhKu.webp";
 
 // Testimonial data
 const testimonials = [
